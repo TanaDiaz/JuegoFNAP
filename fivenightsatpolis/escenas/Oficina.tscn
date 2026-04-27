@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://ctt6e0mr73wsk"]
+
+[ext_resource type="Script" uid="uid://ce8n5wv4jytp" path="res://scripts/Oficina.gd" id="1_x3egt"]
+[ext_resource type="Texture2D" uid="uid://d24q3ee2dsea8" path="res://imagenes/oficina/030e82abaa488762f5d7d32621c50107.jpg" id="2_78xkq"]
+[ext_resource type="Texture2D" uid="uid://4mm31o7a2ih0" path="res://imagenes/oficina/cover1.jpg" id="3_fg1hp"]
+[ext_resource type="Texture2D" uid="uid://8icniksk71mg" path="res://imagenes/oficina/Bonnie_en_la_Oficina.webp" id="4_gh7o0"]
+
+[node name="Oficina" type="Node2D" unique_id=1536108064]
+script = ExtResource("1_x3egt")
+
+[node name="VistaIzquierda" type="Node2D" parent="." unique_id=274768828]
+
+[node name="SpriteIzquierda" type="Sprite2D" parent="VistaIzquierda" unique_id=1173392968]
+texture = ExtResource("2_78xkq")
+
+[node name="BtnPuertaIzq" type="Button" parent="VistaIzquierda" unique_id=923041733]
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="SpritePuertaIzq" type="Sprite2D" parent="VistaIzquierda" unique_id=1223193615]
+
+[node name="SpriteEnemigoIzq" type="Sprite2D" parent="VistaIzquierda" unique_id=74235759]
+
+[node name="VistaFrente" type="Node2D" parent="." unique_id=315428757]
+
+[node name="SpriteFrente" type="Sprite2D" parent="VistaFrente" unique_id=742663215]
+texture = ExtResource("3_fg1hp")
+
+[node name="BtnVentanaFrente" type="Button" parent="VistaFrente" unique_id=755056071]
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="SpriteVentanaCerrada" type="Sprite2D" parent="VistaFrente" unique_id=1364857089]
+
+[node name="SpriteEnemigoVentana" type="Sprite2D" parent="VistaFrente" unique_id=1360617153]
+
+[node name="SpriteLuzVentana" type="Sprite2D" parent="VistaFrente" unique_id=1825079748]
+
+[node name="SpriteVentana" type="Sprite2D" parent="VistaFrente" unique_id=652431051]
+
+[node name="ZonaCamaras" type="ColorRect" parent="VistaFrente" unique_id=1324829875]
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="VistaDerecha" type="Node2D" parent="." unique_id=2121382475]
+
+[node name="SpriteDerecha" type="Sprite2D" parent="VistaDerecha" unique_id=1742380996]
+texture = ExtResource("4_gh7o0")
+
+[node name="SpriteDerecha2" type="Sprite2D" parent="VistaDerecha" unique_id=1916101293]
+texture = ExtResource("4_gh7o0")
+
+[connection signal="pressed" from="VistaIzquierda/BtnPuertaIzq" to="." method="_on_btn_puerta_izq_pressed"]
+[connection signal="pressed" from="VistaFrente/BtnVentanaFrente" to="." method="_on_btn_ventana_frente_pressed"]
