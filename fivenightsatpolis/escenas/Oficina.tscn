@@ -5,12 +5,34 @@
 [ext_resource type="Texture2D" uid="uid://4mm31o7a2ih0" path="res://imagenes/oficina/cover1.jpg" id="3_fg1hp"]
 [ext_resource type="Texture2D" uid="uid://8icniksk71mg" path="res://imagenes/oficina/Bonnie_en_la_Oficina.webp" id="4_gh7o0"]
 
-[node name="Oficina" type="Node2D" unique_id=1536108064]
+[node name="Oficina" type="Control" unique_id=162822980]
+layout_mode = 3
+anchors_preset = 0
 script = ExtResource("1_x3egt")
+
+[node name="ZonaCamaras" type="ColorRect" parent="." unique_id=1324829875]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = 598.0
+offset_right = 1152.0
+offset_bottom = 648.0
+grow_horizontal = 2
+grow_vertical = 0
 
 [node name="VistaIzquierda" type="Node2D" parent="." unique_id=274768828]
 
-[node name="SpriteIzquierda" type="Sprite2D" parent="VistaIzquierda" unique_id=1173392968]
+[node name="SpriteIzquierda" type="TextureRect" parent="VistaIzquierda" unique_id=162746278]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 736.0
+offset_bottom = 552.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
 texture = ExtResource("2_78xkq")
 
 [node name="BtnPuertaIzq" type="Button" parent="VistaIzquierda" unique_id=923041733]
@@ -23,7 +45,15 @@ offset_bottom = 8.0
 
 [node name="VistaFrente" type="Node2D" parent="." unique_id=315428757]
 
-[node name="SpriteFrente" type="Sprite2D" parent="VistaFrente" unique_id=742663215]
+[node name="SpriteFrente" type="TextureRect" parent="VistaFrente" unique_id=1991881345]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 1280.0
+offset_bottom = 720.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
 texture = ExtResource("3_fg1hp")
 
 [node name="BtnVentanaFrente" type="Button" parent="VistaFrente" unique_id=755056071]
@@ -38,17 +68,19 @@ offset_bottom = 8.0
 
 [node name="SpriteVentana" type="Sprite2D" parent="VistaFrente" unique_id=652431051]
 
-[node name="ZonaCamaras" type="ColorRect" parent="VistaFrente" unique_id=1324829875]
-offset_right = 40.0
-offset_bottom = 40.0
-
 [node name="VistaDerecha" type="Node2D" parent="." unique_id=2121382475]
 
-[node name="SpriteDerecha" type="Sprite2D" parent="VistaDerecha" unique_id=1742380996]
+[node name="SpriteDerecha" type="TextureRect" parent="VistaDerecha" unique_id=588149150]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 1600.0
+offset_bottom = 768.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
 texture = ExtResource("4_gh7o0")
 
-[node name="SpriteDerecha2" type="Sprite2D" parent="VistaDerecha" unique_id=1916101293]
-texture = ExtResource("4_gh7o0")
-
+[connection signal="mouse_entered" from="ZonaCamaras" to="." method="_on_zona_camaras_mouse_entered"]
 [connection signal="pressed" from="VistaIzquierda/BtnPuertaIzq" to="." method="_on_btn_puerta_izq_pressed"]
 [connection signal="pressed" from="VistaFrente/BtnVentanaFrente" to="." method="_on_btn_ventana_frente_pressed"]

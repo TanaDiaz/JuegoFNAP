@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://cgyngoe5kn5hl"]
 
+[ext_resource type="Script" uid="uid://dbran77aexuct" path="res://scripts/camaras.gd" id="1_br1gn"]
+
 [node name="Camaras" type="Control" unique_id=1565801142]
 layout_mode = 3
 anchors_preset = 15
@@ -7,3 +9,41 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_br1gn")
+
+[node name="SpriteRender" type="TextureRect" parent="." unique_id=883219148]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+
+[node name="ContenedorMapa" type="Control" parent="." unique_id=1640014453]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+
+[node name="SpritePlano" type="TextureRect" parent="ContenedorMapa" unique_id=1056683622]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+
+[node name="BotonesCamaras" type="Control" parent="ContenedorMapa" unique_id=1216010472]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+
+[node name="Cam_PasilloA_Piso1" type="Button" parent="ContenedorMapa/BotonesCamaras" unique_id=1661052908]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+mouse_filter = 2
+
+[node name="Cam_PasilloB_Piso1" type="Button" parent="ContenedorMapa/BotonesCamaras/Cam_PasilloA_Piso1" unique_id=371690298]
+layout_mode = 0
+offset_right = 8.0
+offset_bottom = 8.0
+mouse_filter = 2
